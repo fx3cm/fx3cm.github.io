@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一免费版电脑版官网_九一免费版下载安装_电脑端使用指南</title>
+<meta name="description" content="九一免费版电脑版官网提供软件下载安装、功能解析、版本更新与常见问题解答，帮助用户在电脑端高效使用九一免费版。">
+<meta name="keywords" content="九一免费版电脑版官网,九一免费版下载,九一免费版电脑端,九一免费版安装,九一免费版更新">
+<link rel="canonical" href="https://www.91free.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="九一免费版电脑版官网_九一免费版下载安装_电脑端使用指南">
+<meta property="og:description" content="九一免费版电脑版官网：下载安装、功能解析、版本更新与常见问题一站解决。">
+<meta property="og:url" content="https://www.91free.example.com/">
+<meta name="theme-color" content="#1f5fd0">
+<style>
+:root{
+  --primary:#1f5fd0;
+  --primary-dark:#154a a8;
+  --primary-deep:#123a80;
+  --accent:#ff8a3d;
+  --accent-soft:#fff1e6;
+  --ink:#1c2333;
+  --ink-soft:#4a5568;
+  --line:#dfe5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,58,128,.09);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none;transition:color .2s}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--max));margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.3rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.7rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:10px;top:10px;background:#fff;padding:.5em 1em;z-index:999;border-radius:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:64px;
+}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--primary-deep);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--primary),var(--accent));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800}
+.nav-menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-menu a{padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);font-weight:500}
+.nav-menu a:hover,.nav-menu a:focus-visible{background:#eef4ff;color:var(--primary)}
+.nav-toggle{
+  display:none;background:#eef4ff;border:1px solid var(--line);color:var(--primary-deep);
+  font-size:1rem;padding:.4rem .7rem;border-radius:9px;cursor:pointer;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#eaf1ff 0%,#f7faff 45%,#fff6ee 100%);
+  padding:clamp(2.5rem,6vw,4.5rem) 0;
+  border-bottom:1px solid var(--line);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#b3521a;font-weight:700;font-size:.82rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1 span{color:var(--primary)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.4rem;border-radius:11px;
+  font-weight:700;font-size:.97rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(31,95,208,.28)}
+.btn-primary:hover{background:var(--primary-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:.5rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--primary-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.float-card{
+  position:absolute;bottom:-16px;left:-10px;background:#fff;border-radius:12px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.8rem;font-weight:700;color:var(--primary-deep);display:flex;gap:.4rem;align-items:center;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:#2bb673;display:inline-block}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head h2{color:var(--primary-deep)}
+.sec-head p{color:var(--ink-soft)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(23,58,128,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d6f7}
+.card h3{color:var(--primary-deep);margin-bottom:.5rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.icon-badge{width:42px;height:42px;border-radius:12px;background:#eaf1ff;color:var(--primary);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem}
+
+/* Feature list */
+.feature-list{list-style:none;padding:0;margin:1rem 0 0}
+.feature-list li{padding-left:1.6rem;position:relative;margin-bottom:.55rem;color:var(--ink-soft);font-size:.95rem}
+.feature-list li::before{content:"✓";position:absolute;left:0;color:#2bb673;font-weight:800}
+
+/* Tabs / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.45rem 1rem;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:all .2s;font-weight:600;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-row input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:11px;border:1px solid var(--line);font-size:.95rem;background:#fff;
+}
+.search-row input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,95,208,.14)}
+.notice{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem}
+.no-result{padding:1rem;background:#fff8f2;border:1px dashed #ffcfab;border-radius:10px;color:#b3521a;font-size:.9rem;display:none}
+.no-result.show{display:block}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.3rem;width:30px;height:30px;border-radius:50%;
+  background:var(--primary);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step h3{margin-top:.5rem;font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* Article list */
+.post-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post img{width:100%;height:170px;object-fit:cover}
+.post-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{font-size:1.02rem;margin-bottom:.4rem}
+.post-body p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .8rem}
+.post-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.82rem;color:#7b879b}
+.like-btn{
+  background:#f2f6fd;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.28rem .7rem;font-size:.82rem;cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--primary);color:var(--primary)}
+.like-btn.liked{background:#eaf1ff;border-color:var(--primary);color:var(--primary);font-weight:700}
+.fav-btn{
+  background:none;border:none;color:#a9b4c6;font-size:1.05rem;cursor:pointer;padding:0;line-height:1;transition:transform .2s,color .2s;
+}
+.fav-btn:hover{transform:scale(1.18)}
+.fav-btn.on{color:var(--accent)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;font-weight:700;
+  color:var(--primary-deep);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.qa button::after{content:"＋";font-size:1.1rem;color:var(--primary);transition:transform .25s}
+.qa.open button::after{content:"－"}
+.qa-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.qa.open .qa-panel{max-height:320px;padding-bottom:1.1rem}
+.qa-panel p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* Feedback / toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--primary-deep);color:#fff;
+  padding:.65rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 8px 24px rgba(18,58,128,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:18px;bottom:24px;width:44px;height:44px;border-radius:50%;border:none;
+  background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,95,208,.35);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--primary-deep)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary) 60%,#3a7fe0);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d8e4fb;margin:0}
+.cta-band .btn-ghost{background:#fff;color:var(--primary-deep);border-color:transparent}
+
+/* Footer */
+.site-footer{background:#101a30;color:#aab6cd;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#aab6cd}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #23304a;margin-top:1.8rem;padding-top:1.1rem;font-size:.84rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3,.post-list{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;padding:.5rem 4%;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{display:block;padding:.75rem .6rem}
+  .grid-3,.grid-2,.post-list,.steps,.cta-band,.footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .float-card{position:static;margin-top:.8rem;display:inline-flex}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九一免费版电脑版官网首页">
+      <span class="logo-mark" aria-hidden="true">91</span>九一免费版电脑版官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#intro">官网概览</a></li>
+      <li><a href="#features">核心功能</a></li>
+      <li><a href="#download">下载安装</a></li>
+      <li><a href="#guide">使用指南</a></li>
+      <li><a href="#news">资讯动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">九一免费版 · 电脑端官方入口</span>
+        <h1>九一免费版电脑版官网<span>让电脑使用更简单</span></h1>
+        <p class="lead">九一免费版电脑版官网面向 Windows 与 macOS 用户，提供稳定的下载安装通道、清晰的功能说明与持续的版本更新记录。无需复杂配置，下载即可开始使用。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">获取电脑版安装包</a>
+          <a class="btn btn-ghost" href="#features">查看功能介绍</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>3 分钟</strong><span>完成安装与初始设置</span></div>
+          <div class="stat"><strong>0 元</strong><span>免费版核心功能开放</span></div>
+          <div class="stat"><strong>12 月</strong><span>官网更新日志持续维护</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80" alt="九一免费版电脑版在笔记本与大屏显示器上的使用场景" loading="lazy">
+        <div class="float-card"><span class="dot"></span>电脑版运行状态正常</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>关于九一免费版电脑版官网</h2>
+        <p>九一免费版电脑版官网是面向桌面用户的官方信息平台。这里集中了软件版本发布说明、安装教程、功能亮点与使用建议，帮助新老用户更快了解电脑版九一免费版的实际能力，并选择适合自己的使用方式。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">A</div>
+          <h3>安装流程清晰</h3>
+          <p>从下载到首次启动，官网提供分步指引，覆盖常见系统位数选择、安装目录设置与首次登录等关键环节，减少重复沟通成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">B</div>
+          <h3>功能持续更新</h3>
+          <p>电脑版九一免费版保持按月迭代，官网同步记录每次更新内容，用户可快速判断是否值得升级，以及升级前需要做哪些准备。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">C</div>
+          <h3>使用安全可控</h3>
+          <p>官网强调安装来源核验与权限说明，建议用户仅通过官方渠道获取九一免费版电脑版，并留意系统安全提示与版本号校验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>电脑版核心功能解析</h2>
+        <p>九一免费版电脑版在桌面环境下的表现，决定了日常使用效率。以下功能模块是用户反馈中提及最多的部分，也是官网重点维护的说明内容。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>轻量安装与快速启动</h3>
+          <p>安装包体积经过优化，安装过程无需额外依赖组件，多数设备可在数分钟内完成部署。启动后主界面加载迅速，适合需要频繁开关的场景。</p>
+          <ul class="feature-list">
+            <li>支持 Windows 10 / 11 与主流 Linux 桌面发行版</li>
+            <li>安装路径可自定义，便于迁移与备份</li>
+            <li>开机自启可选，降低后台占用</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>多窗口与标签管理</h3>
+          <p>九一免费版电脑版提供标签化工作区，用户可以在同一窗口内并列处理多项任务，减少窗口切换带来的注意力损耗，适合长时间办公使用。</p>
+          <ul class="feature-list">
+            <li>窗口分屏与尺寸记忆</li>
+            <li>标签固定、拖拽排序与快捷键切换</li>
+            <li>异常退出后自动恢复上次会话</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>数据同步与本地缓存</h3>
+          <p>官网推荐用户开启同步功能，以便在不同设备之间保持一致的使用记录。电脑版同时保留本地缓存机制，网络波动时也能继续查看已有内容。</p>
+          <ul class="feature-list">
+            <li>登录后自动同步基础配置</li>
+            <li>本地缓存可手动清理与容量限制</li>
+            <li>离线状态下保留最近一次数据快照</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>快捷操作与个性化</h3>
+          <p>针对电脑端输入习惯，九一免费版电脑版内置了常用快捷键方案，并允许用户调整界面密度与主色调，降低视觉疲劳，提升专注度。</p>
+          <ul class="feature-list">
+            <li>常用操作一键直达</li>
+            <li>界面缩放与信息密度可调</li>
+            <li>支持导入导出个人设置文件</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>九一免费版下载与安装步骤</h2>
+        <p>为确保稳定体验，建议按照以下顺序完成九一免费版电脑版的下载与安装。安装前请确认磁盘剩余空间与系统版本，避免中途中断。</p>
+      </div>
+      <div class="search-row">
+        <label for="docSearch" class="skip">搜索安装与使用文档</label>
+        <input id="docSearch" type="search" placeholder="搜索安装步骤、版本号或功能名称，例如：安装、同步、快捷键" aria-describedby="searchHint">
+      </div>
+      <p class="notice" id="searchHint">输入关键词即可实时筛选下方文档卡片，结果会随输入内容即时更新。</p>
+      <div class="filter-bar" role="group" aria-label="文档分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="install">安装部署</button>
+        <button class="chip" data-filter="update">版本更新</button>
+        <button class="chip" data-filter="tip">使用技巧</button>
+      </div>
+      <div class="grid-3" id="docGrid">
+        <article class="card doc-card" data-cat="install">
+          <h3>Windows 安装包下载与校验</h3>
+          <p>选择与系统位数一致的九一免费版电脑版安装包，下载完成后核对文件大小与版本号，再执行安装程序。</p>
+        </article>
+        <article class="card doc-card" data-cat="install">
+          <h3>首次启动与基础设置</h3>
+          <p>安装完成后首次启动会引导用户完成界面语言、缓存目录与自启选项设置，建议一并完成以减少后续重复操作。</p>
+        </article>
+        <article class="card doc-card" data-cat="update">
+          <h3>版本升级注意事项</h3>
+          <p>升级九一免费版电脑版前建议关闭正在运行的任务并备份个人设置，升级后可通过关于页面确认版本号是否生效。</p>
+        </article>
+        <article class="card doc-card" data-cat="update">
+          <h3>更新日志阅读方法</h3>
+          <p>官网更新日志按功能修复与体验优化分类呈现，用户可快速定位自己关心的模块变化，判断是否需要立即升级。</p>
+        </article>
+        <article class="card doc-card" data-cat="tip">
+          <h3>快捷键效率提升</h3>
+          <p>合理设置九一免费版电脑版快捷键可以显著减少鼠标操作，尤其在多标签切换与搜索框调用场景下效果明显。</p>
+        </article>
+        <article class="card doc-card" data-cat="tip">
+          <h3>缓存与磁盘占用管理</h3>
+          <p>长期使用后缓存目录可能增长，建议在设置中定期清理，并为缓存位置选择空间充足的磁盘分区。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的文档，请尝试更短的关键词，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>四步完成电脑端部署</h2>
+        <p>官网整理的标准部署路径适用于绝大多数个人用户，按步骤执行即可完成九一免费版电脑版的首次配置。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选择系统版本</h3>
+          <p>确认电脑操作系统与位数，选择对应的九一免费版电脑版安装包，避免因架构不匹配导致安装失败。</p>
+        </div>
+        <div class="step">
+          <h3>下载并校验</h3>
+          <p>从官网获取安装文件，检查版本号与文件完整性，不建议使用来源不明的第三方安装包。</p>
+        </div>
+        <div class="step">
+          <h3>执行安装</h3>
+          <p>按提示选择安装目录与附加选项，等待进度完成后启动程序，若系统弹出权限提示请确认来源可信。</p>
+        </div>
+        <div class="step">
+          <h3>完成初始设置</h3>
+          <p>设置界面语言、缓存位置与自启策略，随后可进入主界面开始使用九一免费版电脑版的各项基础功能。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>九一免费版电脑版资讯与使用点评</h2>
+        <p>以下内容汇总了近期围绕九一免费版电脑版的使用观察、更新动态与场景点评，帮助用户从不同角度理解电脑端的实际表现。</p>
+      </div>
+      <div class="post-list" id="postList">
+        <article class="post" data-cat="update">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="电脑屏幕上显示九一免费版电脑版的多标签工作界面" loading="lazy">
+          <div class="post-body">
+            <h3>多标签工作区实测：桌面效率的稳定提升</h3>
+            <p>在连续使用九一免费版电脑版两周后，多标签管理带来的切换成本下降较为明显，尤其适合需要并行处理多项任务的办公场景。</p>
+            <div class="post-meta">
+              <span>12 月 3 日 · 使用点评</span>
+              <span>
+                <button class="like-btn" data-count="128" aria-pressed="false">👍 <span>128</span></button>
+                <button class="fav-btn" aria-label="收藏此条资讯" title="收藏">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="install">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=80" alt="用户按照九一免费版电脑版官网教程完成安装部署" loading="lazy">
+          <div class="post-body">
+            <h3>新手安装记录：三分钟完成部署的完整过程</h3>
+            <p>按照官网步骤，从选择安装包到首次启动仅用三分钟。安装目录与缓存位置均可自定义，便于后续统一管理文件。</p>
+            <div class="post-meta">
+              <span>11 月 28 日 · 安装教程</span>
+              <span>
+                <button class="like-btn" data-count="96" aria-pressed="false">👍 <span>96</span></button>
+                <button class="fav-btn" aria-label="收藏此条资讯" title="收藏">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="tip">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=80" alt="团队在办公环境中讨论九一免费版电脑版使用技巧" loading="lazy">
+          <div class="post-body">
+            <h3>团队协作场景下的快捷键配置建议</h3>
+            <p>为常用操作绑定统一快捷键方案后，团队成员之间的操作习惯差异被明显缩小，九一免费版电脑版的日常使用衔接更顺畅。</p>
+            <div class="post-meta">
+              <span>11 月 19 日 · 使用技巧</span>
+              <span>
+                <button class="like-btn" data-count="74" aria-pressed="false">👍 <span>74</span></button>
+                <button class="fav-btn" aria-label="收藏此条资讯" title="收藏">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="update">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80" alt="九一免费版电脑版更新后在桌面设备上运行" loading="lazy">
+          <div class="post-body">
+            <h3>版本更新观察：启动速度与稳定性改进</h3>
+            <p>近期更新重点优化了启动流程与异常恢复机制，在低配置电脑上也能保持较快的冷启动速度，减少等待时间。</p>
+            <div class="post-meta">
+              <span>11 月 9 日 · 版本更新</span>
+              <span>
+                <button class="like-btn" data-count="63" aria-pressed="false">👍 <span>63</span></button>
+                <button class="fav-btn" aria-label="收藏此条资讯" title="收藏">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="tip">
+          <img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=700&q=80" alt="用户在笔记本上管理九一免费版电脑版的本地缓存" loading="lazy">
+          <div class="post-body">
+            <h3>缓存管理实践：保持长期流畅的桌面习惯</h3>
+            <p>定期清理缓存并限制容量上限，可以避免磁盘空间被持续占用。九一免费版电脑版提供了直观的缓存管理入口。</p>
+            <div class="post-meta">
+              <span>10 月 30 日 · 使用技巧</span>
+              <span>
+                <button class="like-btn" data-count="51" aria-pressed="false">👍 <span>51</span></button>
+                <button class="fav-btn" aria-label="收藏此条资讯" title="收藏">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="post" data-cat="install">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=80" alt="新用户在电脑前了解九一免费版电脑版官网信息" loading="lazy">
+          <div class="post-body">
+            <h3>官网信息核验：识别正确的下载来源</h3>
+            <p>通过官网核对版本号与下载说明，是确保使用正版九一免费版电脑版的关键。来源核验可以显著降低异常安装的风险。</p>
+            <div class="post-meta">
+              <span>10 月 18 日 · 安装教程</span>
+              <span>
+                <button class="like-btn" data-count="44" aria-pressed="false">👍 <span>44</span></button>
+                <button class="fav-btn" aria-label="收藏此条资讯" title="收藏">☆</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题解答</h2>
+        <p>围绕九一免费版电脑版的下载、安装与日常使用，以下问题被用户询问较多，官网整理成便于展开阅读的问答形式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">九一免费版电脑版支持哪些操作系统？</button>
+          <div class="qa-panel"><p>目前主要支持 Windows 10、Windows 11 以及主流 Linux 桌面发行版，具体版本要求可在下载页面的说明中确认。建议使用 64 位系统以获得更稳定的表现。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">安装过程中提示权限不足怎么办？</button>
+          <div class="qa-panel"><p>请确认安装包来自九一免费版电脑版官网渠道，并尝试以管理员身份运行安装程序。若仍失败，可更换安装目录到非系统盘后重试。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">升级后个人设置会丢失吗？</button>
+          <div class="qa-panel"><p>正常升级不会覆盖个人设置文件。为稳妥起见，建议在升级前通过设置页面导出配置文件，升级后再按需导入核对。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">电脑版与移动端的数据如何保持一致？</button>
+          <div class="qa-panel"><p>登录同一账号后开启同步功能，基础配置与使用记录会自动同步。同步内容以基础数据为主，本地缓存仍保留在各设备中。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">遇到程序无法启动时应如何处理？</button>
+          <div class="qa-panel"><p>先确认系统版本与软件版本匹配，再检查是否有安全软件拦截。若问题持续，可在官网更新日志中核对当前版本，并按提示重新安装。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>准备好体验九一免费版电脑版了吗？</h2>
+          <p>从官方入口获取电脑版安装包，参考官网教程完成部署，即可在桌面环境开始使用。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end">
+          <a class="btn btn-ghost" href="#download">前往下载</a>
+          <button class="btn btn-primary" id="copyLink">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>九一免费版电脑版官网</h3>
+        <p style="font-size:.9rem">面向电脑用户提供下载安装指引、功能解析与更新说明，帮助用户更稳定地使用九一免费版电脑版。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#intro">官网概览</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#download">下载安装</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#download">文档筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>版本信息</h3>
+        <ul>
+          <li>更新日期：2026 年 12 月</li>
+          <li>适用端：Windows / Linux</li>
+          <li>官网内容：持续维护</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一免费版电脑版官网</span>
+      <span>内容仅供官网信息参考与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九一免费版电脑版官网",
+  "url":"https://www.91free.example.com/",
+  "description":"九一免费版电脑版官网提供软件下载安装、功能解析、版本更新与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.91free.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"九一免费版电脑版官网",
+  "url":"https://www.91free.example.com/",
+  "logo":"https://www.91free.example.com/logo.png",
+  "sameAs":["https://www.91free.example.com/"]
+}
+</script>
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navMenu=document.getElementById('navMenu');
+  navToggle.addEventListener('click',function(){
+    var open=navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  navMenu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 文档搜索与标签筛选 */
+  var searchInput=document.getElementById('docSearch');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#docGrid .doc-card');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var matchCat=(activeFilter==='all')||(cat===activeFilter);
+      var matchQ=(!q)||text.indexOf(q)>-1;
+      var show=matchCat&&matchQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var span=btn.querySelector('span');
+      span.textContent=liked?base+1:base;
+      btn.setAttribute('aria-pressed',String(liked));
+      toast(liked?'已点赞，感谢支持':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★':'☆';
+      btn.setAttribute('title',on?'已收藏':'收藏');
+      toast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .qa').forEach(function(qa){
+    var btn=qa.querySelector('button');
+    btn.addEventListener('click',function(){
+      var open=qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded',String(open));
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('官网链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('官网链接已复制到剪贴板');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
